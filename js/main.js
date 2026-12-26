@@ -34,3 +34,4 @@ carregar("lista-ministerios", "data/ministerios.json", (m) => {
   card.append(el("h3", m.nome), el("p", m.descricao), link(m.link, m.texto_link));
   return card;
 });
+const v=document.querySelector('video');if(v&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}
