@@ -1,0 +1,59 @@
+# Como editar o conteúdo do site (arquivos `.json`)
+
+A agenda e os ministérios são controlados por dois arquivos JSON. Para atualizá-los, não é necessário mexer em HTML, CSS ou JavaScript: basta editar os arquivos da pasta [data](./data) e depois fazer o commit.
+
+### EXEMPLO: `agenda.json`: cultos e encontros da semana (exibidos em `index.html`)
+
+```json
+[
+  {
+    "dia": "Sábado",
+    "eventos": [
+      {
+        "horario": "7h",
+        "titulo": "Café dos Homens",
+        "descricao": "Café, conversa e comunhão.",
+        "video": ""
+      }
+    ]
+  }
+]
+```
+
+| Campo | Obrigatório | Descrição |
+|---|---|---|
+| `dia` | sim | Dia da semana |
+| `eventos` | sim | Lista de encontros daquele dia |
+| `horario` | sim | Horário já formatado (ex.: `9h`, `19h30`) |
+| `titulo` | sim | Nome do culto ou encontro |
+| `descricao` | sim | Texto curto sobre o encontro |
+| `video` | não | Link de um vídeo. Se preenchido, exibe "Assistir vídeo" |
+
+### EXEMPLO: `ministerios.json`: ministérios (exibidos em `ministerios.html`)
+
+```json
+[
+  {
+    "nome": "JELP",
+    "descricao": "Juventude, com culto aos sábados às 19h30.",
+    "link": "https://instagram.com/jelp_pira",
+    "texto_link": "Ver no Instagram"
+  }
+]
+```
+
+| Campo | Obrigatório | Descrição |
+|---|---|---|
+| `nome` | sim | Nome do ministério |
+| `descricao` | sim | Texto curto sobre o ministério |
+| `link` | sim | Endereço aberto ao clicar (Instagram, WhatsApp, vídeo etc.) |
+| `texto_link` | sim | Texto do link (ex.: `Ver no Instagram`) |
+
+### Regras gerais
+
+- Cada arquivo é uma lista entre colchetes `[ ]`. Separe os itens com vírgula, sem vírgula depois do último.
+- A ordem no arquivo é a ordem exibida no site.
+- Se um arquivo tiver erro de formatação (JSON inválido), a seção mostra uma mensagem com o telefone da secretaria em vez de quebrar a página.
+- O horário dos cultos de domingo também aparece no topo do `index.html`. Ao mudá-lo, altere nos dois lugares.
+- Endereço, contatos, texto do Alpha, menu e rodapé ficam nos arquivos HTML.
+- Dúvidas gerais, entrar em contato com o editor da página.

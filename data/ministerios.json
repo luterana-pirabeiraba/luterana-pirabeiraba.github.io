@@ -1,0 +1,38 @@
+[
+  {
+    "nome": "Ministério Infantil",
+    "descricao": "Um espaço para as crianças conhecerem o amor de Deus.",
+    "link": "https://wa.me/554734670446?text=Olá!%20Quero%20saber%20sobre%20o%20ministério%20infantil.",
+    "texto_link": "Perguntar horários"
+  },
+  {
+    "nome": "PGM",
+    "descricao": "Pequenos Grupos Multiplicadores: fé e amizade vividas de perto.",
+    "link": "https://wa.me/554734670446?text=Olá!%20Quero%20participar%20de%20um%20PGM.",
+    "texto_link": "Encontrar um grupo"
+  },
+  {
+    "nome": "Projeto Casa",
+    "descricao": "Encontros e retiros para casais. As datas e os horários variam.",
+    "link": "https://www.instagram.com/reel/Dc1Y82nO9ZM/",
+    "texto_link": "Assistir vídeo"
+  },
+  {
+    "nome": "JELP",
+    "descricao": "Juventude, com culto aos sábados às 19h30.",
+    "link": "https://instagram.com/jelp_pira",
+    "texto_link": "Ver no Instagram"
+  },
+  {
+    "nome": "JUMP",
+    "descricao": "O nosso jumirim.",
+    "link": "https://instagram.com/jump_pira",
+    "texto_link": "Ver no Instagram"
+  },
+  {
+    "nome": "Missão Diaconal",
+    "descricao": "Acolhimento, cestas básicas e brechó solidário.",
+    "link": "https://luterana-pirabeiraba.github.io/missao-diaconal/",
+    "texto_link": "Conhecer e ajudar"
+  }
+]

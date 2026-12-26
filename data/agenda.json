@@ -1,0 +1,58 @@
+[
+  {
+    "dia": "Domingo",
+    "eventos": [
+      {
+        "horario": "9h",
+        "titulo": "Culto da manhã",
+        "descricao": "Para toda a família.",
+        "video": "https://www.instagram.com/reel/Df4xx_3pMR2/"
+      },
+      {
+        "horario": "19h",
+        "titulo": "Culto da noite",
+        "descricao": "Para toda a comunidade.",
+        "video": ""
+      }
+    ]
+  },
+  {
+    "dia": "Terça",
+    "eventos": [
+      {
+        "horario": "15h",
+        "titulo": "Culto da Missão Diaconal",
+        "descricao": "Até 16h15, com pequenos grupos. Aberto a todos.",
+        "video": "https://www.instagram.com/reel/Dec9uhwu5-b/"
+      }
+    ]
+  },
+  {
+    "dia": "Quarta",
+    "eventos": [
+      {
+        "horario": "19h30",
+        "titulo": "Culto das Mulheres",
+        "descricao": "Geralmente neste dia e horário.",
+        "video": "https://www.instagram.com/reel/DgjBz60uxKx/"
+      }
+    ]
+  },
+  {
+    "dia": "Sábado",
+    "eventos": [
+      {
+        "horario": "7h",
+        "titulo": "Café dos Homens",
+        "descricao": "Café, conversa e comunhão.",
+        "video": "https://www.instagram.com/reel/DeCJ4_JO-6B/"
+      },
+      {
+        "horario": "19h30",
+        "titulo": "Culto da JELP",
+        "descricao": "O culto da nossa juventude.",
+        "video": ""
+      }
+    ]
+  }
+]
