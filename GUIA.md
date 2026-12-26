@@ -57,3 +57,8 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 - O horário dos cultos de domingo também aparece no topo do `index.html`. Ao mudá-lo, altere nos dois lugares.
 - Endereço, contatos, texto do Alpha, menu e rodapé ficam nos arquivos HTML.
 - Dúvidas gerais, entrar em contato com o editor da página.
+
+
+### Vídeos
+
+A página `videos.html` mostra automaticamente os links de reels ou posts do Instagram presentes nos dois arquivos JSON.

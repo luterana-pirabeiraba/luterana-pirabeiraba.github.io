@@ -35,3 +35,23 @@ carregar("lista-ministerios", "data/ministerios.json", (m) => {
   return card;
 });
 const v=document.querySelector('video');if(v&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+
+// Aba de vídeos: reúne os links do Instagram de agenda.json e ministerios.json
+const videos = document.getElementById("videos");
+if (videos) Promise.all(["data/agenda.json", "data/ministerios.json"].map((u) => fetch(u).then((r) => r.json())))
+  .then(([agenda, ministerios]) => {
+    const itens = [
+      ...agenda.flatMap((d) => d.eventos.map((e) => [e.titulo, e.video])),
+      ...ministerios.map((m) => [m.nome, m.link])
+    ];
+    videos.replaceChildren(...itens.flatMap(([titulo, url]) => {
+      const reel = /instagram\.com\/(reel|p)\/([\w-]+)/.exec(url || "");
+      if (!reel) return [];
+      const card = el("article"), quadro = el("iframe");
+      quadro.src = `https://www.instagram.com/${reel[1]}/${reel[2]}/embed/`;
+      quadro.title = titulo; quadro.loading = "lazy"; quadro.allowFullscreen = true;
+      card.append(el("h3", titulo), quadro, link(url, "Abrir no Instagram"));
+      return [card];
+    }));
+  })
+  .catch(() => { videos.textContent = "Não foi possível carregar os vídeos."; });
