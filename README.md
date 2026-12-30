@@ -3,7 +3,8 @@
 Repositório do site institucional da **Igreja Luterana de Pirabeiraba**, comunidade da IECLB em Joinville/SC.
 
 O projeto pode ser acessado em:
-👉 _(adicionar o endereço após a publicação)_
+👉nluterana-pirabeiraba.github.io/
+Resources
 
 ## 📋 Sobre o Projeto
 
@@ -66,3 +67,17 @@ A Missão Diaconal tem site próprio: https://luterana-pirabeiraba.github.io/mis
 ## 📜 LICENSE
 
 © 2026 luterana-pirabeiraba. All rights reserved. This repository is public for GitHub Pages deployment purposes. No permission is granted to copy, modify, distribute, or reuse the source code without prior written permission.
+
+Este site usa o template HESED, de StyleShout (https://www.styleshout.com),
+conforme a licença do template. O template não pode ser revendido nem
+redistribuído "como está".
+
+Os textos, o logotipo e as fotos próprios de luterana-pirabeiraba são
+© 2026 luterana-pirabeiraba, todos os direitos reservados. Fontes, ícones,
+imagens e bibliotecas de terceiros seguem as respectivas licenças.
+
+## 📜 Licença
+
+O layout usa o template HESED, de [StyleShout](https://www.styleshout.com), conforme `LICENSE-HESED.txt`. O crédito no rodapé deve ser mantido.
+
+Textos, logotipos e fotos próprios são © 2026 luterana-pirabeiraba, todos os direitos reservados. Bibliotecas de terceiros seguem as próprias licenças.
