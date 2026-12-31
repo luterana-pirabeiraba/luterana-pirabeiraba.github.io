@@ -207,3 +207,32 @@ iframe:focus-visible {
 .ss-copyright a {
   text-decoration: underline;
 }
+
+/* rodapé: logo da igreja ao lado do da IECLB, no mesmo tamanho */
+.footer-marcas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+}
+
+.footer-marcas img {
+  width: auto;
+  height: 110px;
+  padding: 8px;
+  background: #fff;
+}
+
+/* vídeos: último culto, centralizado antes da lista */
+.ultimo-culto {
+  max-width: 80rem;
+  margin: 0 auto 6rem;
+  text-align: center;
+}
+
+.ultimo-culto iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.6rem;
+  border: 0;
+}

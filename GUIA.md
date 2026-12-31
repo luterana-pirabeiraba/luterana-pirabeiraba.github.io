@@ -63,4 +63,6 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 
 ### Vídeos
 
+O destaque "Último culto", no topo da página, mostra sozinho o envio mais recente do canal da igreja no YouTube. Se o último envio não for um culto, ele aparecerá ali do mesmo jeito.
+
 A página `videos.html` mostra automaticamente os links de reels ou posts do Instagram presentes nos dois arquivos JSON.
