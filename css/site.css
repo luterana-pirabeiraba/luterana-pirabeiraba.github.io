@@ -236,6 +236,11 @@ iframe:focus-visible {
   background: #fff;
 }
 
+/* vídeos: título, descrição e vídeo centralizados em cada bloco */
+#videos .events-list__item {
+  text-align: center;
+}
+
 /* vídeos: último culto, centralizado antes da lista */
 .ultimo-culto {
   max-width: 80rem;

@@ -93,7 +93,7 @@
   // Identifica links de publicações e Reels do Instagram e cria
   // incorporações (iframes) para exibir os conteúdos na página.
   montar("videos", () => Promise.all([ler("agenda"), ler("ministerios")]), ([a, m]) =>
-    [...a.flatMap((d) => d.eventos.map((e) => [e.titulo, e.video])), ...m.map((x) => [x.nome, x.link])].flatMap(([t, url]) => {
+    [...a.flatMap((d) => d.eventos.map((e) => [e.titulo, e.descricao, e.video])), ...m.map((x) => [x.nome, x.descricao, x.link])].flatMap(([t, texto, url]) => {
 
       // Verifica se o endereço corresponde a uma publicação
       // ou Reel do Instagram e extrai seu tipo e identificador.
@@ -111,12 +111,11 @@
       });
 
       // Define as dimensões e remove a borda do iframe.
-      q.style.cssText = "width:100%;height:620px;border:0";
+      q.style.cssText = "display:block;width:100%;max-width:40rem;height:620px;margin:0 auto;border:0";
 
-      // Cria o bloco com o título e o link para abrir a publicação.
-      // O iframe é inserido antes do último elemento do bloco.
-      const c = item(t, "", null, link(url, "Abrir no Instagram"), 2);
-      c.insertBefore(q, c.lastChild);
+      // Cria o bloco com título, descrição e o vídeo incorporado,
+      // que já permite abrir a publicação no Instagram.
+      const c = item(t, texto, null, q, 2);
 
       return [c];
     })

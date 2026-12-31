@@ -11,7 +11,7 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
 <div class="column large-half tab-full">
 <div class="row">
 <div class="column large-7 medium-full"><h4 class="h6" aria-level="2">Onde estamos</h4><p>Rua Olavo Bilac, 368<br/>Pirabeiraba, Joinville/SC, 89239-100</p><p><a class="btn btn--footer" href="https://www.google.com/maps/dir/?api=1&amp;destination=-26.2077583,-48.9087444">Como chegar</a></p></div>
-<div class="column large-5 medium-full"><h4 class="h6" aria-level="2">Links rápidos</h4><ul class="footer-list"><li><a href="index.html">Início</a></li><li><a href="ministerios.html">Ministérios</a></li><li><a href="videos.html">Vídeos</a></li><li><a href="index.html#alpha">Alpha</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+<div class="column large-5 medium-full"><h4 class="h6" aria-level="2">Links rápidos</h4><ul class="footer-list"><li><a href="index.html">Início</a></li><li><a href="ministerios.html">Ministérios</a></li><li><a href="videos.html">Vídeos</a></li><li><a href="contato.html">Contato</a></li></ul></div>
 </div>
 </div>
 </div> <!-- end footer-top -->
