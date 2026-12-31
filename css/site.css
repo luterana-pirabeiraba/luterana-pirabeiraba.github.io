@@ -298,6 +298,25 @@ iframe:focus-visible {
   transition: none;
 }
 
+/* curso Alpha: player com os vídeos mais recentes do canal */
+.series-content__subscribe {
+  padding: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.series-content__subscribe iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.6rem;
+  border: 0;
+}
+
+.series-content__subscribe a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
 /* título acima das redes sociais */
 .social-titulo {
   margin: 0 0 3.2rem;
