@@ -269,6 +269,28 @@ iframe:focus-visible {
   }
 }
 
+/* telas maiores: citação compacta dentro da coluna e botão logo abaixo do endereço */
+@media screen and (min-width: 801px) {
+  .s-visita .connect-content blockquote {
+    margin: 0;
+    padding: 0 0 0 2rem;
+  }
+
+  .s-visita .connect-content blockquote p {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.7;
+  }
+
+  .s-visita .connect-content blockquote cite {
+    margin-top: 1.2rem;
+  }
+
+  .s-visita .connect-content .btn {
+    margin-top: 0;
+  }
+}
+
 /* a seção de convites logo abaixo já traz a linha divisória; menos vão entre as duas */
 .s-visita .connect-content {
   padding-bottom: 6rem;
