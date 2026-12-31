@@ -236,3 +236,19 @@ iframe:focus-visible {
   margin-bottom: 1.6rem;
   border: 0;
 }
+
+/* menu do celular aberto (o tema o esconde em telas até 800px) */
+@media screen and (max-width: 800px) {
+  .header-nav-wrap.is-open {
+    display: block;
+    animation: abrir-menu 0.3s ease-out;
+  }
+}
+
+@keyframes abrir-menu {
+  from { opacity: 0; transform: translate3d(0, -1rem, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-nav-wrap.is-open { animation: none; }
+}

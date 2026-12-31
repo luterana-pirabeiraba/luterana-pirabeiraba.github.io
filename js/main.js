@@ -1,171 +1,49 @@
-/* ===================================================================
- * Hesed 1.0.0 - Main JS
- *
- * ------------------------------------------------------------------- */
+// Comportamento do site: tela de carregamento, menu do celular, rolagem suave e "voltar ao topo".
+(() => {
+  const html = document.documentElement;
 
-(function($) {
+  // tela de carregamento: some quando a página termina de carregar (ou em 6 s)
+  const concluir = () => {
+    html.classList.remove("ss-preload");
+    html.classList.add("ss-loaded");
+  };
+  addEventListener("load", concluir);
+  setTimeout(concluir, 6000);
 
-    "use strict";
-    
-    const cfg = {
-                scrollDuration : 800, // smoothscroll duration
-                mailChimpURL   : ''   // mailchimp url
-                };
-    const $WIN = $(window);
+  // menu do celular
+  const botao = document.querySelector(".header-menu-toggle");
+  const menu = document.querySelector(".header-nav-wrap");
+  const abrirMenu = (aberto) => {
+    menu.classList.toggle("is-open", aberto);
+    botao.classList.toggle("is-clicked", aberto);
+    botao.setAttribute("aria-expanded", aberto);
+  };
+  const menuAberto = () => menu.classList.contains("is-open");
+  botao.addEventListener("click", (e) => { e.preventDefault(); abrirMenu(!menuAberto()); });
+  botao.addEventListener("keydown", (e) => {
+    if (e.key === " ") { e.preventDefault(); abrirMenu(!menuAberto()); }
+  });
+  addEventListener("keydown", (e) => { if (e.key === "Escape") abrirMenu(false); });
+  menu.addEventListener("click", (e) => { if (e.target.closest("a")) abrirMenu(false); });
 
-    // Add the User Agent to the <html>
-    // will be used for IE10/IE11 detection (Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2; Trident/6.0; rv:11.0))
-    const doc = document.documentElement;
-    doc.setAttribute('data-useragent', navigator.userAgent);
+  // rolagem suave nos links com a classe "smoothscroll"
+  document.querySelectorAll(".smoothscroll").forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const alvo = document.querySelector(link.hash);
+      if (!alvo) return;
+      e.preventDefault();
+      const semMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      alvo.scrollIntoView({ behavior: semMovimento ? "auto" : "smooth" });
+      history.replaceState(null, "", link.hash);
+      // leva o foco do teclado para o destino
+      if (!alvo.hasAttribute("tabindex")) alvo.setAttribute("tabindex", "-1");
+      alvo.focus({ preventScroll: true });
+    });
+  });
 
-
-   /* Preloader
-    * -------------------------------------------------- */
-    const ssPreloader = function() {
-
-        $("html").addClass('ss-preload');
-
-        let pronto = false;
-        const concluir = function() {
-            if (pronto) return;
-            pronto = true;
-
-            // force page scroll position to top at page refresh
-            // $('html, body').animate({ scrollTop: 0 }, 'normal');
-
-            // will first fade out the loading animation 
-            $("#loader").fadeOut("slow", function() {
-                // will fade out the whole DIV that covers the website.
-                $("#preloader").delay(300).fadeOut("slow");
-            }); 
-            
-            // for hero content animations 
-            $("html").removeClass('ss-preload');
-            $("html").addClass('ss-loaded');
-
-        };
-
-        $WIN.on('load', concluir);
-        setTimeout(concluir, 6000);
-    };
-
-
-   /* Mobile Menu
-    * ---------------------------------------------------- */ 
-    const ssMobileMenu = function() {
-
-        const toggleButton = $('.header-menu-toggle');
-        const nav = $('.header-nav-wrap');
-
-        toggleButton.on('click', function(event){
-            event.preventDefault();
-
-            toggleButton.toggleClass('is-clicked');
-            toggleButton.attr('aria-expanded', toggleButton.hasClass('is-clicked'));
-            nav.slideToggle();
-        });
-
-        // Espaço abre o menu; Esc fecha
-        toggleButton.on('keydown', function(event) {
-            if (event.key === ' ') { event.preventDefault(); toggleButton.trigger('click'); }
-        });
-        $(document).on('keydown', function(event) {
-            if (event.key === 'Escape' && toggleButton.hasClass('is-clicked')) toggleButton.trigger('click');
-        });
-
-        if (toggleButton.is(':visible')) nav.addClass('mobile');
-
-        $WIN.on('resize', function() {
-            if (toggleButton.is(':visible')) nav.addClass('mobile');
-            else nav.removeClass('mobile');
-        });
-
-        nav.find('a').on("click", function() {
-
-            if (nav.hasClass('mobile')) {
-                toggleButton.toggleClass('is-clicked');
-                toggleButton.attr('aria-expanded', toggleButton.hasClass('is-clicked'));
-                nav.slideToggle(); 
-            }
-        });
-
-    };
-
-
-   /* Alert Boxes
-    * ------------------------------------------------------ */
-    const ssAlertBoxes = function() {
-
-        $('.alert-box').on('click', '.alert-box__close', function() {
-            $(this).parent().fadeOut(500);
-        }); 
-
-    };
-
-    
-   /* Smooth Scrolling
-    * ------------------------------------------------------ */
-    const ssSmoothScroll = function() {
-        
-        $('.smoothscroll').on('click', function (e) {
-            const target = this.hash;
-            const $target = $(target);
-            
-            e.preventDefault();
-            e.stopPropagation();
-
-            const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-            $('html, body').stop().animate({
-                'scrollTop': $target.offset().top
-            }, reduzir ? 0 : cfg.scrollDuration, 'swing').promise().done(function () {
-
-                // check if menu is open
-                if ($('body').hasClass('menu-is-open')) {
-                    $('.header-menu-toggle').trigger('click');
-                }
-
-                if (window.location.hash !== target) window.history.replaceState(null, '', target);
-
-                // leva o foco do teclado para o destino
-                if (!$target.is('[tabindex]')) $target.attr('tabindex', '-1');
-                $target[0].focus({ preventScroll: true });
-            });
-        });
-
-    };
-
-
-   /* Back to Top
-    * ------------------------------------------------------ */
-    const ssBackToTop = function() {
-        
-        const pxShow      = 500;
-        const $goTopButton = $(".ss-go-top")
-
-        // Show or hide the button
-        if ($(window).scrollTop() >= pxShow) $goTopButton.addClass('link-is-visible');
-
-        $(window).on('scroll', function() {
-            if ($(window).scrollTop() >= pxShow) {
-                if(!$goTopButton.hasClass('link-is-visible')) $goTopButton.addClass('link-is-visible')
-            } else {
-                $goTopButton.removeClass('link-is-visible')
-            }
-        });
-    };
-
-
-   /* Initialize
-    * ------------------------------------------------------ */
-    (function ssInit() {
-
-        ssPreloader();
-        ssMobileMenu();
-        ssAlertBoxes();
-        ssSmoothScroll();
-        ssBackToTop();
-
-    })();
-
-})(jQuery);
+  // botão "voltar ao topo"
+  const topo = document.querySelector(".ss-go-top");
+  const mostrarTopo = () => topo.classList.toggle("link-is-visible", scrollY >= 500);
+  addEventListener("scroll", mostrarTopo, { passive: true });
+  mostrarTopo();
+})();
