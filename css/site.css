@@ -492,3 +492,35 @@ iframe:focus-visible {
     letter-spacing: 0.15rem;
   }
 }
+
+/* contato: títulos das seções e um cartão para cada informação */
+.contato-titulo {
+  margin: 6rem 0 1.2rem;
+}
+
+.contato-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 2rem;
+}
+
+.contato-card {
+  padding: 2.4rem;
+  background: #f5f3f0;
+  border-top: 3px solid #a8937a;
+  overflow-wrap: anywhere;
+}
+
+.contato-card h3 {
+  margin: 0 0 1.2rem;
+  font-size: 1.8rem;
+}
+
+.contato-card p {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.contato-card a {
+  text-decoration: underline;
+}
