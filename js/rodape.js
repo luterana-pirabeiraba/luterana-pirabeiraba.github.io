@@ -5,8 +5,8 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
 <div class="column large-4 medium-5 tab-full">
 <p>Comunidade Luterana de Pirabeiraba, parte da Igreja Evangélica de Confissão Luterana no Brasil (IECLB).</p>
 <div class="footer-marcas">
-<a class="site-footer-logo" href="index.html"><img alt="Luterana Pirabeiraba" src="img/web/logo-igreja-preto-262.webp" width="262" height="260" loading="lazy"/></a>
-<a href="https://www.luterano.org.br/"><img alt="IECLB" src="img/web/logo-ieclb-262.webp" width="262" height="260" loading="lazy"/></a>
+<a class="site-footer-logo" href="index.html"><img alt="Luterana Pirabeiraba" src="img/logos/logo_igreja_branco.png" width="900" height="900" loading="lazy"/></a>
+<a href="https://www.luterano.org.br/"><img alt="IECLB" src="img/logos/logo_IECLB_branco.png" width="900" height="900" loading="lazy"/></a>
 </div></div>
 <div class="column large-half tab-full">
 <div class="row">

@@ -231,9 +231,7 @@ iframe:focus-visible {
 
 .footer-marcas img {
   width: auto;
-  height: 110px;
-  padding: 8px;
-  background: #fff;
+  height: 150px;
 }
 
 /* aviso de horários e seção "Primeira visita?" */
@@ -443,8 +441,7 @@ iframe:focus-visible {
   }
 
   .footer-marcas img {
-    height: 80px;
-    padding: 6px;
+    height: 120px;
   }
 
   .s-footer .btn--footer {
@@ -493,34 +490,55 @@ iframe:focus-visible {
   }
 }
 
-/* contato: títulos das seções e um cartão para cada informação */
+/* contato: títulos das seções e informações nas colunas do tema */
 .contato-titulo {
   margin: 6rem 0 1.2rem;
 }
 
-.contato-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
-  gap: 2rem;
-}
-
-.contato-card {
-  padding: 2.4rem;
-  background: #f5f3f0;
-  border-top: 3px solid #a8937a;
+.contato-info {
   overflow-wrap: anywhere;
 }
 
-.contato-card h3 {
-  margin: 0 0 1.2rem;
-  font-size: 1.8rem;
+/* convite "Participe!": centralizado, com o versículo em tamanho de leitura */
+@media screen and (min-width: 801px) {
+  .connect-content .column.convite {
+    align-items: center;
+    padding-right: 16px;
+    padding-left: 16px;
+    text-align: center;
+  }
+
+  .convite > p,
+  .convite blockquote {
+    max-width: 70rem;
+  }
+
+  .convite blockquote {
+    margin: 1.2rem 0 4rem;
+    padding: 0;
+    border: 0;
+  }
+
+  .convite blockquote p {
+    font-size: 2rem;
+    line-height: 1.7;
+  }
+
+  .convite blockquote cite {
+    margin-top: 1.2rem;
+  }
+
+  .connect-content .convite .btn {
+    max-width: 40rem;
+    margin: 0;
+  }
 }
 
-.contato-card p {
-  margin: 0;
-  font-size: 1.6rem;
+/* respiro entre o titulo e o texto de "Nossos encontros" */
+.events-header .subhead {
+  margin-bottom: 2rem;
 }
 
-.contato-card a {
+.contato-info a {
   text-decoration: underline;
 }
