@@ -318,7 +318,7 @@ iframe:focus-visible {
 }
 
 /* título acima das redes sociais */
-.social-titulo {
+.s-social .social-titulo {
   margin: 0 0 3.2rem;
   color: #ffffff;
   font-size: 2.2rem;
