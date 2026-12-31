@@ -266,3 +266,34 @@ iframe:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .header-nav-wrap.is-open { animation: none; }
 }
+
+/* ===================================================================
+ * botões sobre fundo escuro: um único padrão (contorno branco, acende em branco)
+ * ------------------------------------------------------------------- */
+:is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn,
+:is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:hover,
+:is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:focus {
+  background: transparent !important;
+  border: 0.2rem solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* passar o mouse: só em aparelhos com mouse, para não ficar aceso depois do toque */
+@media (hover: hover) {
+  :is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:hover {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
+/* clique, toque e teclado */
+:is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:active,
+:is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:focus-visible {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* acende na hora em que é pressionado, sem esperar a transição */
+:is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:active {
+  transition: none;
+}

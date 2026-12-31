@@ -10,6 +10,9 @@
   addEventListener("load", concluir);
   setTimeout(concluir, 6000);
 
+  // no iPhone, o botão só "acende" ao toque se a página escutar o evento
+  addEventListener("touchstart", () => {}, { passive: true });
+
   // menu do celular
   const botao = document.querySelector(".header-menu-toggle");
   const menu = document.querySelector(".header-nav-wrap");
