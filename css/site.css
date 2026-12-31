@@ -236,6 +236,48 @@ iframe:focus-visible {
   background: #fff;
 }
 
+/* aviso de horários e seção "Primeira visita?" */
+.about-sched .aviso-horarios {
+  font-size: 1.5rem;
+}
+
+.visita-header {
+  text-align: center;
+}
+
+.visita-header blockquote {
+  max-width: 70rem;
+  margin: 0 auto 6rem;
+  padding: 0;
+  border: 0;
+}
+
+@media screen and (max-width: 800px) {
+  .s-visita .connect-content .column {
+    margin: 0 0 3.2rem;
+    padding-top: 0;
+    padding-bottom: 0;
+    border: 0;
+  }
+
+  .s-visita .connect-content h3 {
+    margin-top: 0;
+  }
+
+  .s-visita .connect-content p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* a seção de convites logo abaixo já traz a linha divisória; menos vão entre as duas */
+.s-visita .connect-content {
+  padding-bottom: 6rem;
+}
+
+.s-visita + .s-connect {
+  padding-top: 9.6rem;
+}
+
 /* vídeos: título, descrição e vídeo centralizados em cada bloco */
 #videos .events-list__item {
   text-align: center;
