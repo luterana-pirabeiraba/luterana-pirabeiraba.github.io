@@ -1,2 +1,0 @@
-Coloque aqui o vídeo da capa com o nome hero.mp4 (video/hero.mp4).
-Enquanto o arquivo não existir, a capa mostra a imagem.
