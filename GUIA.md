@@ -54,8 +54,8 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 - Cada arquivo é uma lista entre colchetes `[ ]`. Separe os itens com vírgula, sem vírgula depois do último.
 - A ordem no arquivo é a ordem exibida no site.
 - Se um arquivo tiver erro de formatação (JSON inválido), a seção mostra uma mensagem com o telefone da secretaria em vez de quebrar a página.
-- O horário dos cultos de domingo também aparece no topo do `index.html`. Ao mudá-lo, altere nos dois lugares.
-- Endereço, contatos, texto do Alpha, menu e rodapé ficam nos arquivos HTML.
+- O horário dos cultos de domingo também aparece no `index.html`, no bloco "Cultos de domingo", logo abaixo da capa. Ao mudá-lo, altere ali e no `agenda.json`.
+- Endereço, contatos, texto do Alpha, menu e rodapé ficam nos arquivos HTML. O endereço que aparece em cada evento da agenda fica em `js/dados.js`.
 - Dúvidas gerais, entrar em contato com o editor da página.
 
 
