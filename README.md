@@ -35,8 +35,11 @@ Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000
 ├── css/        base.css e main.css (do template) e site.css (ajustes)
 ├── js/         scripts do template e dados.js (lê data/)
 ├── data/       agenda.json e ministerios.json
-├── images/     imagens do template
-├── img/        logotipos e fotos da igreja (img/web/: versões leves)
+├── img/        imagens do site
+│   ├── logos/    logotipos da igreja
+│   ├── igreja/   fotos da igreja
+│   ├── web/      versões leves usadas nas páginas
+│   └── modelos/  ícones do template
 ├── video/      vídeo da capa (hero.mp4)
 ├── GUIA.md
 ├── LICENSE-HESED.txt
