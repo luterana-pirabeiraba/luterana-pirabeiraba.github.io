@@ -17,6 +17,8 @@ A agenda e os ministérios são editados nos arquivos da pasta `data/`:
 
 A página de vídeos reúne os links do Instagram desses dois arquivos. Os demais textos ficam nos arquivos `.html`. Veja o [Guia](GUIA.md).
 
+O vídeo da capa é o arquivo `video/hero.mp4`. Enquanto ele não existir, a capa mostra a imagem.
+
 ## 🛠️ Arquitetura técnica
 
 Site estático em HTML, CSS e JavaScript (com jQuery), sobre o template HESED, sem build ou backend. O formulário de contato abre o programa de e-mail do visitante.
@@ -30,11 +32,12 @@ Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000
 ├── ministerios.html
 ├── videos.html
 ├── contato.html
-├── css/        base.css e main.css (do template)
+├── css/        base.css e main.css (do template) e site.css (ajustes)
 ├── js/         scripts do template e dados.js (lê data/)
 ├── data/       agenda.json e ministerios.json
 ├── images/     imagens do template
-├── img/        logotipos e fotos da igreja
+├── img/        logotipos e fotos da igreja (img/web/: versões leves)
+├── video/      vídeo da capa (hero.mp4)
 ├── GUIA.md
 ├── LICENSE-HESED.txt
 └── README.md

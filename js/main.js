@@ -25,7 +25,10 @@
 
         $("html").addClass('ss-preload');
 
-        $WIN.on('load', function() {
+        let pronto = false;
+        const concluir = function() {
+            if (pronto) return;
+            pronto = true;
 
             // force page scroll position to top at page refresh
             // $('html, body').animate({ scrollTop: 0 }, 'normal');
@@ -40,7 +43,10 @@
             $("html").removeClass('ss-preload');
             $("html").addClass('ss-loaded');
 
-        });
+        };
+
+        $WIN.on('load', concluir);
+        setTimeout(concluir, 6000);
     };
 
 
@@ -55,7 +61,16 @@
             event.preventDefault();
 
             toggleButton.toggleClass('is-clicked');
+            toggleButton.attr('aria-expanded', toggleButton.hasClass('is-clicked'));
             nav.slideToggle();
+        });
+
+        // Espaço abre o menu; Esc fecha
+        toggleButton.on('keydown', function(event) {
+            if (event.key === ' ') { event.preventDefault(); toggleButton.trigger('click'); }
+        });
+        $(document).on('keydown', function(event) {
+            if (event.key === 'Escape' && toggleButton.hasClass('is-clicked')) toggleButton.trigger('click');
         });
 
         if (toggleButton.is(':visible')) nav.addClass('mobile');
@@ -69,6 +84,7 @@
 
             if (nav.hasClass('mobile')) {
                 toggleButton.toggleClass('is-clicked');
+                toggleButton.attr('aria-expanded', toggleButton.hasClass('is-clicked'));
                 nav.slideToggle(); 
             }
         });
@@ -98,16 +114,22 @@
             e.preventDefault();
             e.stopPropagation();
 
+            const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
             $('html, body').stop().animate({
                 'scrollTop': $target.offset().top
-            }, cfg.scrollDuration, 'swing').promise().done(function () {
+            }, reduzir ? 0 : cfg.scrollDuration, 'swing').promise().done(function () {
 
                 // check if menu is open
                 if ($('body').hasClass('menu-is-open')) {
                     $('.header-menu-toggle').trigger('click');
                 }
 
-                window.location.hash = target;
+                if (window.location.hash !== target) window.history.replaceState(null, '', target);
+
+                // leva o foco do teclado para o destino
+                if (!$target.is('[tabindex]')) $target.attr('tabindex', '-1');
+                $target[0].focus({ preventScroll: true });
             });
         });
 

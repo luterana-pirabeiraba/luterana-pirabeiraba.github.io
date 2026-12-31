@@ -2746,7 +2746,7 @@ html.no-csstransitions .hero-content {
   padding-bottom: 19.2rem;
   min-height: 80rem;
   background-color: #050505;
-  background-image: url(../images/pattern.jpg);
+  background-image: url(../img/web/padrao.webp);
   background-size: 760px 380px;
   color: #ffffff;
   position: relative;
@@ -3384,11 +3384,11 @@ html.no-csstransitions .hero-content {
 }
 
 .page-header--contact {
-  background-image: url(../images/header-bgs/contact-header-bg-2000.jpg);
+  background-image: url(../img/web/cabecalho-contato.webp);
 }
 
 .page-header--events {
-  background-image: url(../images/header-bgs/events-header-bg-2000.jpg);
+  background-image: url(../img/web/cabecalho-ministerios.webp);
 }
 
 .page-header--connect {

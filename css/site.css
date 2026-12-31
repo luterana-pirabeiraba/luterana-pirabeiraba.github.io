@@ -1,0 +1,209 @@
+/* ===================================================================
+ * Complementos ao tema HESED (não alterar base.css / main.css para isto)
+ * ------------------------------------------------------------------- */
+
+/* preloader: some sozinho quando a página termina de carregar */
+html.ss-loaded #loader {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+html.ss-loaded #preloader {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.6s 0.9s,
+    visibility 0s 1.5s;
+}
+
+/* capa: fundo (imagem) atrás da película escura do tema */
+.s-hero {
+  isolation: isolate;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  will-change: transform;
+}
+
+.hero-bg__media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* vídeo da capa: fica invisível até começar a tocar; a imagem aparece por baixo */
+.hero-bg__video {
+  opacity: 0;
+  transition: opacity 0.8s;
+  pointer-events: none;
+}
+
+.hero-bg__video.is-playing {
+  opacity: 1;
+}
+
+/* -------------------------------------------------------------------
+ * botão flutuante de WhatsApp (mesmo tamanho e canto do "voltar ao topo")
+ * ------------------------------------------------------------------- */
+.whats-flutuante {
+  z-index: 3;
+  position: fixed;
+  right: 4.8rem;
+  bottom: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 60px;
+  background-color: #a8957e;
+  color: #000000;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s;
+}
+
+.whats-flutuante svg {
+  fill: currentColor;
+}
+
+.whats-flutuante:hover,
+.whats-flutuante:focus {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* o "voltar ao topo" sobe para ficar acima do WhatsApp, sem encostar */
+.ss-go-top {
+  bottom: calc(4rem + 60px + 1.2rem);
+}
+
+/* "Role para ver mais" (vertical, no computador) sobe para não ficar atrás do botão */
+@media screen and (min-width: 801px) {
+  .hero-scroll {
+    bottom: 11.2rem;
+  }
+}
+
+@media screen and (max-width: 1400px) {
+  .whats-flutuante {
+    right: 3.2rem;
+    bottom: 3.6rem;
+  }
+
+  .ss-go-top {
+    bottom: calc(3.6rem + 60px + 1.2rem);
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .whats-flutuante {
+    right: 1.6rem;
+    bottom: 1.6rem;
+  }
+
+  .ss-go-top {
+    right: 1.6rem;
+    bottom: calc(1.6rem + 60px + 1.2rem);
+  }
+}
+
+/* ao aparecer, o "voltar ao topo" desliza só um pouco, sem passar por cima do WhatsApp */
+.ss-go-top:not(.link-is-visible) {
+  transform: translate3d(0, 1.2rem, 0);
+}
+
+@media screen and (max-width: 600px) {
+  .whats-flutuante {
+    width: 50px;
+    height: 50px;
+  }
+
+  .ss-go-top {
+    bottom: calc(1.6rem + 50px + 1.2rem);
+  }
+
+  .ss-go-top a {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+  }
+}
+
+/* ===================================================================
+ * acessibilidade
+ * ------------------------------------------------------------------- */
+
+/* foco visível ao navegar pelo teclado (anel preto e branco, aparece em fundo claro e escuro) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+iframe:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #000000;
+}
+
+[tabindex="-1"]:focus {
+  outline: 0;
+}
+
+/* link "Pular para o conteúdo": só aparece ao receber o foco do teclado */
+.pular-conteudo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 600;
+  padding: 1.2rem 2rem;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.4rem;
+  transform: translate3d(0, -150%, 0);
+}
+
+.pular-conteudo:focus {
+  color: #000000;
+  transform: none;
+}
+
+/* contraste: textos que estavam apagados demais sobre o fundo preto */
+.hero-social a {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.ss-copyright {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* "reduzir movimento": sem animações de entrada */
+@media (prefers-reduced-motion: reduce) {
+  html.ss-loaded .hero-content,
+  .dots-jump > div {
+    animation: none;
+  }
+
+  html.ss-loaded #loader,
+  html.ss-loaded #preloader,
+  .hero-bg__video,
+  .ss-go-top,
+  .whats-flutuante {
+    transition: none;
+  }
+}
+
+/* link do crédito sublinhado, para não depender só da cor */
+.ss-copyright a {
+  text-decoration: underline;
+}
