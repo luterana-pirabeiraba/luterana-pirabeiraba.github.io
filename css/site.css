@@ -328,8 +328,13 @@ iframe:focus-visible {
 /* ===================================================================
  * rodapé mais compacto
  * ------------------------------------------------------------------- */
+/* menos vão entre as redes sociais e o rodapé */
+.s-social {
+  padding-bottom: 4.8rem;
+}
+
 .s-footer {
-  padding-top: 6.4rem;
+  padding-top: 3.2rem;
   padding-bottom: 4rem;
   line-height: 1.7;
 }
@@ -353,8 +358,12 @@ iframe:focus-visible {
 }
 
 @media screen and (max-width: 800px) {
+  .s-social {
+    padding-bottom: 2.4rem;
+  }
+
   .s-footer {
-    padding-top: 4rem;
+    padding-top: 2.4rem;
     padding-bottom: 2.4rem;
     font-size: 1.5rem;
   }
