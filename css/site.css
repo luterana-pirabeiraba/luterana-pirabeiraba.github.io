@@ -297,3 +297,11 @@ iframe:focus-visible {
 :is(.hero-content__buttons, .s-about, .series-content__buttons, .s-footer) .btn:active {
   transition: none;
 }
+
+/* título acima das redes sociais */
+.social-titulo {
+  margin: 0 0 3.2rem;
+  color: #ffffff;
+  font-size: 2.2rem;
+  text-align: center;
+}
