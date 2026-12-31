@@ -78,6 +78,6 @@ imagens e bibliotecas de terceiros seguem as respectivas licenças.
 
 ## 📜 Licença
 
-O layout usa o template HESED, de [StyleShout](https://www.styleshout.com), conforme `LICENSE-HESED.txt`. O crédito no rodapé deve ser mantido.
+Layout: template HESED, de [StyleShout](https://www.styleshout.com), conforme `LICENSE-HESED.txt`. Mantenha o crédito no rodapé.
 
-Textos, logotipos e fotos próprios são © 2026 luterana-pirabeiraba, todos os direitos reservados. Bibliotecas de terceiros seguem as próprias licenças.
+Textos e logotipos próprios: © 2026 luterana-pirabeiraba. Bibliotecas e imagens de terceiros seguem as próprias licenças.
