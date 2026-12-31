@@ -187,6 +187,20 @@ iframe:focus-visible {
   color: rgba(255, 255, 255, 0.6);
 }
 
+/* menu do topo: letras em branco puro e um pouco mais encorpadas */
+.header-nav {
+  font-weight: 600;
+}
+
+.header-nav a {
+  color: #ffffff;
+}
+
+.header-nav a:hover,
+.header-nav a:focus {
+  color: #a8957e;
+}
+
 /* "reduzir movimento": sem animações de entrada */
 @media (prefers-reduced-motion: reduce) {
   html.ss-loaded .hero-content,
