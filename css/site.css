@@ -398,3 +398,19 @@ iframe:focus-visible {
     line-height: 1.6;
   }
 }
+
+/* "voltar ao topo": contorno para o botão não sumir no fundo preto */
+.ss-go-top a {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+
+/* telas muito estreitas: botões com texto longo não passam da largura */
+@media screen and (max-width: 360px) {
+  .hero-content__buttons .btn,
+  .s-about .btn,
+  .series-content__buttons .btn,
+  #contactForm .btn {
+    padding: 0 1rem;
+    letter-spacing: 0.15rem;
+  }
+}

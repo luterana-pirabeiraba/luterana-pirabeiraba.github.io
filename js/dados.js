@@ -98,4 +98,11 @@ if (f) f.addEventListener("submit", (ev) => {
   location.href = "mailto:comunidade.pirabeiraba@gmail.com?subject=" + encodeURIComponent("Contato pelo site: " + f.cName.value) +
     "&body=" + encodeURIComponent(f.cMessage.value + "\n\n" + f.cName.value + " - " + f.cEmail.value);
 });
+
+// mesma mensagem do formulário, pelo WhatsApp
+document.getElementById("enviarWhats")?.addEventListener("click", () => {
+  const nome = f.cName.value.trim(), mensagem = f.cMessage.value.trim();
+  const texto = ["Olá!", nome && `Meu nome é ${nome}.`, mensagem || "Gostaria de saber mais sobre a igreja."].filter(Boolean).join(" ");
+  location.href = "https://wa.me/554734670446?text=" + encodeURIComponent(texto);
+});
 })();

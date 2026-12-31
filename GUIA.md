@@ -57,7 +57,7 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 - O horário dos cultos de domingo também aparece no `index.html`, no bloco "Cultos de domingo", logo abaixo da capa. Ao mudá-lo, altere ali e no `agenda.json`.
 - O bloco "Próximo encontro" da página inicial é calculado sozinho a partir de `agenda.json`. Para ele funcionar, escreva o dia pelo nome (Domingo, Segunda, Terça, Quarta, Quinta, Sexta, Sábado) e o horário como `9h` ou `19h30`.
 - O vídeo da capa é o arquivo `video/hero.mp4`. Enquanto ele não existir, a capa mostra a imagem.
-- Endereço, contatos, texto do Alpha, menu e rodapé ficam nos arquivos HTML. O endereço que aparece em cada evento da agenda fica em `js/dados.js`.
+- Endereço, contatos, texto do Alpha e menu ficam nos arquivos HTML. O rodapé das quatro páginas fica em `js/rodape.js`. O endereço que aparece em cada evento da agenda fica em `js/dados.js`.
 - Dúvidas gerais, entrar em contato com o editor da página.
 
 

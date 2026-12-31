@@ -33,7 +33,7 @@ Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000
 ├── videos.html
 ├── contato.html
 ├── css/        base.css e main.css (do template) e site.css (ajustes)
-├── js/         main.js (menu e rolagem) e dados.js (lê data/)
+├── js/         main.js (menu e rolagem), dados.js (lê data/) e rodape.js
 ├── data/       agenda.json e ministerios.json
 ├── img/        imagens do site
 │   ├── logos/    logotipos da igreja
