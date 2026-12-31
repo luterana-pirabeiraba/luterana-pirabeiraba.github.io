@@ -32,15 +32,15 @@ Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000
 ├── ministerios.html
 ├── videos.html
 ├── contato.html
-├── css/        base.css e main.css (do template) e site.css (ajustes)
-├── js/         main.js (menu e rolagem), dados.js (lê data/) e rodape.js
-├── data/       agenda.json e ministerios.json
-├── img/        imagens do site
-│   ├── logos/    logotipos da igreja
-│   ├── igreja/   fotos da igreja
-│   ├── web/      versões leves usadas nas páginas
-│   └── modelos/  ícones do template
-├── video/      vídeo da capa (hero.mp4)
+├── css/            base.css e main.css (do template) e site.css (ajustes)
+├── js/             main.js (menu e rolagem), dados.js (lê data/) e rodape.js
+├── data/           agenda.json e ministerios.json
+├── img/            imagens do site
+│   ├── logos/      logotipos da igreja
+│   ├── igreja/     fotos da igreja
+│   ├── web/        versões leves usadas nas páginas
+│   └── modelos/    ícones do template
+├── video/          vídeo da capa (hero.mp4)
 ├── GUIA.md
 ├── LICENSE-HESED.txt
 └── README.md
