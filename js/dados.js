@@ -83,7 +83,14 @@
 
   // Lê os dados de ministerios.json e cria um bloco para cada ministério,
   // com nome, descrição e link para acessar mais informações.
-  montar("lista-ministerios", () => ler("ministerios"), (d) => d.map((m) => item(m.nome, m.descricao, null, link(m.link, m.texto_link), 2)));
+  montar("lista-ministerios", () => ler("ministerios"), (d) => d.map((m) => {
+    const c = item(m.nome, m.descricao, null, link(m.link, m.texto_link), 2);
+
+    // Segundo link opcional, para o Instagram do ministério.
+    if (m.instagram) c.append(" · ", link(m.instagram, "Ver no Instagram"));
+
+    return c;
+  }));
 
   // ============================================================
   // MONTAGEM DA ÁREA DE VÍDEOS

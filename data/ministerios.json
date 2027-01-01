@@ -1,37 +1,38 @@
 [
   {
     "nome": "Ministério Infantil",
-    "descricao": "Um espaço para as crianças conhecerem o amor de Deus.",
+    "descricao": "Um espaço para as crianças conhecerem o amor de Deus de um jeito próprio para a idade delas. Durante os cultos em família, elas participam do culto infantil.",
     "link": "https://wa.me/554734670446?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Ministério%20Infantil.",
     "texto_link": "Perguntar horários"
   },
   {
     "nome": "PGM",
-    "descricao": "Pequenos Grupos Multiplicadores: fé e amizade vividas de perto.",
+    "descricao": "Pequenos Grupos Multiplicadores: encontros semanais para partilhar a mesa e refletir sobre a Palavra pregada no culto de domingo. São abertos a todos, independentemente de fé ou cultura, e acolhem bem quem está começando ou quer conhecer a fé de perto. Ser, fazer e multiplicar.",
     "link": "https://wa.me/554734670446?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20PGMs%20e%20como%20participar.",
-    "texto_link": "Encontrar um grupo"
+    "texto_link": "Encontrar um grupo",
+    "instagram": "https://www.instagram.com/pgm.multiplicador/"
   },
   {
     "nome": "Projeto Casa",
-    "descricao": "Encontros e retiros para casais. As datas e os horários variam.",
+    "descricao": "Encontros e retiros para casais que desejam construir um casamento firmado em Deus, com tempo para cuidar da relação e fortalecer a família. As datas e os horários variam.",
     "link": "https://www.instagram.com/reel/Dc1Y82nO9ZM/",
     "texto_link": "Assistir vídeo"
   },
   {
     "nome": "JELP",
-    "descricao": "Juventude, com culto aos sábados às 19h30.",
+    "descricao": "A Juventude Luterana reúne jovens que querem mais de Deus, em comunhão, louvor e Palavra. Culto aos sábados, às 19h30. Vem também!",
     "link": "https://instagram.com/jelp_pira",
     "texto_link": "Ver no Instagram"
   },
   {
     "nome": "JUMP",
-    "descricao": "O nosso jumirim.",
+    "descricao": "Grupo de pré-mirins (8 a 11 anos) e mirins (11 a 16 anos), para crescer na fé e fazer amizades. Encontros todos os sábados, às 14h30. É aberto: venha participar!",
     "link": "https://instagram.com/jump_pira",
     "texto_link": "Ver no Instagram"
   },
   {
     "nome": "Missão Diaconal",
-    "descricao": "Acolhimento, cestas básicas e brechó solidário.",
+    "descricao": "Serve e acolhe famílias com carinho e dignidade, compartilhando o amor de Cristo na mesa, no cuidado e no serviço. Conta também com cestas básicas e brechó solidário.",
     "link": "https://luterana-pirabeiraba.github.io/missao-diaconal/",
     "texto_link": "Conhecer e ajudar"
   }
