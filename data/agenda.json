@@ -3,19 +3,9 @@
     "dia": "Domingo",
     "eventos": [
       {
-        "horario": "9h",
-        "titulo": "Culto da manhã",
-        "descricao": "Para toda a família.",
-        "titulo_video": "Culto de domingo",
-        "descricao_video": "O culto de domingo reúne a comunidade para louvar, ouvir a Palavra e viver a comunhão. Como Igreja, queremos construir pontes, amar, viver transformados e anunciar o que Cristo veio trazer.",
-        "video": "https://www.instagram.com/reel/Df4xx_3pMR2/"
-      },
-      {
-        "horario": "19h",
-        "titulo": "Culto da noite",
-        "descricao": "Para toda a comunidade.",
-        "titulo_video": "Culto de domingo",
-        "descricao_video": "O culto de domingo reúne a comunidade para louvar, ouvir a Palavra e viver a comunhão. Como Igreja, queremos construir pontes, amar, viver transformados e anunciar o que Cristo veio trazer.",
+        "horario": "9h e 19h",
+        "titulo": "Culto de domingo",
+        "descricao": "O culto de domingo reúne a comunidade para louvar, ouvir a Palavra e viver a comunhão. Como Igreja, queremos construir pontes, amar, viver transformados e anunciar o que Cristo veio trazer.",
         "video": "https://www.instagram.com/reel/Df4xx_3pMR2/"
       }
     ]
