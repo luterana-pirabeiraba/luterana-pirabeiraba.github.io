@@ -6,12 +6,16 @@
         "horario": "9h",
         "titulo": "Culto da manhã",
         "descricao": "Para toda a família.",
+        "titulo_video": "Culto de domingo",
+        "descricao_video": "O culto de domingo reúne a comunidade para louvar, ouvir a Palavra e viver a comunhão. Como Igreja, queremos construir pontes, amar, viver transformados e anunciar o que Cristo veio trazer.",
         "video": "https://www.instagram.com/reel/Df4xx_3pMR2/"
       },
       {
         "horario": "19h",
         "titulo": "Culto da noite",
         "descricao": "Para toda a comunidade.",
+        "titulo_video": "Culto de domingo",
+        "descricao_video": "O culto de domingo reúne a comunidade para louvar, ouvir a Palavra e viver a comunhão. Como Igreja, queremos construir pontes, amar, viver transformados e anunciar o que Cristo veio trazer.",
         "video": "https://www.instagram.com/reel/Df4xx_3pMR2/"
       }
     ]
@@ -23,6 +27,7 @@
         "horario": "15h",
         "titulo": "Culto da Missão Diaconal",
         "descricao": "Até 16h15, com pequenos grupos. Aberto a todos.",
+        "descricao_video": "Um tempo de fé e acolhimento, em que o amor de Jesus se mostra no cuidado e no serviço às famílias.",
         "video": "https://www.instagram.com/reel/Dec9uhwu5-b/"
       }
     ]
@@ -34,6 +39,7 @@
         "horario": "19h30",
         "titulo": "Culto das Mulheres",
         "descricao": "Uma vez por mês neste dia e horário.",
+        "descricao_video": "Um encontro para mulheres de todas as histórias ouvirem a Palavra, partilharem a vida e lembrarem que têm lugar na família de Deus.",
         "video": "https://www.instagram.com/reel/DgjBz60uxKx/"
       }
     ]
@@ -45,6 +51,7 @@
         "horario": "7h",
         "titulo": "Café dos Homens",
         "descricao": "Café, conversa e comunhão uma vez por mês.",
+        "descricao_video": "Homens reunidos para tomar café, louvar, ter comunhão e ouvir o que a Palavra de Deus ensina para a vida em casa, no trabalho e na sociedade.",
         "video": "https://www.instagram.com/reel/DeCJ4_JO-6B/"
       },
       {

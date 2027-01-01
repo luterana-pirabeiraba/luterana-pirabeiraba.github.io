@@ -28,6 +28,8 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 | `titulo` | sim | Nome do culto ou encontro |
 | `descricao` | sim | Texto curto sobre o encontro |
 | `video` | não | Link de um vídeo. Se preenchido, exibe "Assistir vídeo" |
+| `titulo_video` | não | Título usado só na página de vídeos |
+| `descricao_video` | não | Texto usado só na página de vídeos |
 
 ### EXEMPLO: `ministerios.json`: ministérios (exibidos em `ministerios.html`)
 

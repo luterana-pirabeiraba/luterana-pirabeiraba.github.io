@@ -100,7 +100,7 @@
   // Identifica links de publicações e Reels do Instagram e cria
   // incorporações (iframes) para exibir os conteúdos na página.
   montar("videos", () => Promise.all([ler("agenda"), ler("ministerios")]), ([a, m]) =>
-    [...a.flatMap((d) => d.eventos.map((e) => [e.titulo, e.descricao, e.video])), ...m.map((x) => [x.nome, x.descricao, x.link])].flatMap(([t, texto, url]) => {
+    [...a.flatMap((d) => d.eventos.map((e) => [e.titulo_video || e.titulo, e.descricao_video || e.descricao, e.video])), ...m.map((x) => [x.nome, x.descricao, x.link])].flatMap(([t, texto, url], i, todos) => {
 
       // Verifica se o endereço corresponde a uma publicação
       // ou Reel do Instagram e extrai seu tipo e identificador.
@@ -108,6 +108,9 @@
 
       // Ignora links que não correspondem ao formato esperado.
       if (!r) return [];
+
+      // O mesmo vídeo em mais de um encontro aparece uma vez só.
+      if (todos.findIndex((v) => v[2] === url) < i) return [];
 
       // Cria o iframe de incorporação do conteúdo do Instagram.
       // O carregamento é adiado até que o navegador precise exibi-lo.
