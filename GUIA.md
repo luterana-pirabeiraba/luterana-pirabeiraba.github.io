@@ -1,6 +1,6 @@
 # Como editar o conteúdo do site (arquivos `.json`)
 
-A agenda e os ministérios são controlados por arquivos JSON. Para atualizá-los, não é necessário mexer em HTML, CSS ou JavaScript: basta editar os arquivos da pasta [data](./data) e depois fazer o commit.
+A agenda, os ministérios e os vídeos são controlados por arquivos JSON. Para atualizá-los, não é necessário mexer em HTML, CSS ou JavaScript: basta editar os arquivos da pasta [data](./data) e depois fazer o commit.
 
 ### EXEMPLO: `agenda.json`: cultos e encontros da semana (exibidos em `index.html`)
 
@@ -35,7 +35,7 @@ A agenda e os ministérios são controlados por arquivos JSON. Para atualizá-lo
 [
   {
     "nome": "JELP",
-    "descricao": "Juventude, com culto aos sábados às 19h30.",
+    "descricao": "Juventude, com culto aos sábados às 19h.",
     "link": "https://instagram.com/jelp_pira",
     "texto_link": "Ver no Instagram"
   }
@@ -55,7 +55,10 @@ A agenda e os ministérios são controlados por arquivos JSON. Para atualizá-lo
 - Cada arquivo é uma lista entre colchetes `[ ]`. Separe os itens com vírgula, sem vírgula depois do último.
 - A ordem no arquivo é a ordem exibida no site.
 - Se um arquivo tiver erro de formatação (JSON inválido), a seção mostra uma mensagem com o telefone da secretaria em vez de quebrar a página.
-- O horário dos cultos de domingo também aparece no `index.html`, no bloco "Cultos de domingo", logo abaixo da capa. Ao mudá-lo, altere ali e no `agenda.json`.
+- Os horários aparecem em mais de um lugar. Ao mudar um deles, altere todos:
+  - Culto de domingo: `agenda.json`, `videos.json` e, no `index.html`, o bloco "Cultos de domingo".
+  - JELP, JUMP e Missão Diaconal: `agenda.json` e `ministerios.json`.
+  - Missão Diaconal, Culto das Mulheres e Café dos Homens: também no `videos.json`.
 - O vídeo da capa é o arquivo `video/hero.mp4`. Enquanto ele não existir, a capa mostra a imagem.
 - Endereço, contatos, texto do Alpha e menu ficam nos arquivos HTML. O rodapé das quatro páginas fica em `js/rodape.js`. O endereço que aparece em cada evento da agenda fica em `js/dados.js`.
 - Dúvidas gerais, entrar em contato com o editor da página.

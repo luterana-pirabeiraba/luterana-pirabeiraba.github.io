@@ -22,7 +22,7 @@ O vídeo da capa é o arquivo `video/hero.mp4`. Enquanto ele não existir, a cap
 
 ## 🛠️ Arquitetura técnica
 
-Site estático em HTML, CSS e JavaScript puro, sobre o template HESED, sem build ou backend. O formulário de contato abre o programa de e-mail do visitante.
+Site estático em HTML, CSS e JavaScript puro, sobre o template HESED, sem build ou backend. O formulário de contato abre o programa de e-mail do visitante ou o WhatsApp.
 
 Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000` e acesse `http://localhost:8000`. Abrir o `index.html` com dois cliques não carrega os arquivos JSON.
 
@@ -38,7 +38,6 @@ Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000
 ├── data/           agenda.json, ministerios.json e videos.json
 ├── img/            imagens do site
 │   ├── logos/      logotipos da igreja
-│   ├── igreja/     fotos da igreja
 │   ├── web/        versões leves usadas nas páginas
 │   └── modelos/    ícones do template
 ├── video/          vídeo da capa (hero.mp4)
