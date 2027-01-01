@@ -1,39 +1,39 @@
 [
   {
+    "nome": "Missão Diaconal",
+    "descricao": "Nosso propósito é glorificar a Deus e, como fruto do seu amor, servir ao próximo em suas necessidades espirituais, emocionais e materiais, por meio da Palavra e de ações concretas de cuidado, como cestas básicas e brechó solidário. Como parte da ação diaconal da IECLB, entendemos que cuidar do próximo é inseparável do anúncio do Evangelho. O culto, às terças, às 15h, é de toda a Igreja e acolhe também as famílias atendidas, para que vivam a fé, a comunhão e o pertencimento.",
+    "link": "https://luterana-pirabeiraba.github.io/missao-diaconal/",
+    "texto_link": "Conhecer e ajudar"
+  },
+  {
     "nome": "Ministério Infantil",
-    "descricao": "Ensino sobre o amor de Deus na linguagem das crianças. Durante os cultos em família, elas participam do culto infantil.",
+    "descricao": "Um espaço para as crianças conhecerem o amor de Deus. Durante os cultos em família, elas participam do culto infantil.",
     "link": "https://wa.me/554734670446?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Ministério%20Infantil.",
     "texto_link": "Perguntar horários"
   },
   {
     "nome": "PGM",
-    "descricao": "Pequenos Grupos Multiplicadores: encontros semanais para partilhar a mesa e refletir sobre a pregação do domingo. Abertos a pessoas de qualquer fé ou cultura, inclusive a quem está começando.",
+    "descricao": "Pequenos Grupos Multiplicadores: um encontro semanal de irmãos para partilhar a mesa e refletir sobre a Palavra pregada nos cultos de domingo. É aberto a todas as pessoas, independentemente de fé ou cultura, e quer ser acessível a quem está começando ou quer conhecer a fé de perto. Ser, fazer e multiplicar.",
     "link": "https://wa.me/554734670446?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20PGMs%20e%20como%20participar.",
     "texto_link": "Encontrar um grupo",
     "instagram": "https://www.instagram.com/pgm.multiplicador/"
   },
   {
     "nome": "Projeto Casa",
-    "descricao": "Encontros e retiros para casais. As datas e os horários variam.",
+    "descricao": "Encontros e retiros para casais, que lembram a beleza e a importância de um casamento firmado em Deus. É um tempo para Deus tocar corações e restaurar histórias, com frutos que alcançam toda a família e as próximas gerações. As datas e os horários variam.",
     "link": "https://www.instagram.com/reel/Dc1Y82nO9ZM/",
     "texto_link": "Assistir vídeo"
   },
   {
     "nome": "JELP",
-    "descricao": "Juventude Luterana: comunhão, louvor e Palavra, com culto aos sábados, às 19h.",
+    "descricao": "A Juventude Luterana é a juventude da Luterana Pirabeiraba, para jovens que querem mais de Deus. O culto é aos sábados, às 19h. Vem também!",
     "link": "https://instagram.com/jelp_pira",
     "texto_link": "Ver no Instagram"
   },
   {
     "nome": "JUMP",
-    "descricao": "Pré-mirins (8 a 11 anos) e mirins (11 a 16 anos). Grupo aberto, todos os sábados, às 14h30.",
+    "descricao": "Grupo de pré-mirins (8 a 11 anos) e mirins (11 a 16 anos) da Luterana Pirabeiraba. Os encontros são todos os sábados, às 14h30. O grupo é aberto: venha participar!",
     "link": "https://instagram.com/jump_pira",
     "texto_link": "Ver no Instagram"
-  },
-  {
-    "nome": "Missão Diaconal",
-    "descricao": "Glorificar a Deus e servir ao próximo em suas necessidades espirituais, emocionais e materiais, com a Palavra e ações concretas de cuidado. Como parte da ação diaconal da IECLB, cuidar e anunciar o Evangelho são uma só missão. O culto, às terças, às 15h, é de toda a Igreja e acolhe também as famílias atendidas.",
-    "link": "https://luterana-pirabeiraba.github.io/missao-diaconal/",
-    "texto_link": "Conhecer e ajudar"
   }
 ]
