@@ -198,6 +198,11 @@
   // Localiza o formulário de contato da página.
   const f = document.getElementById("contactForm");
 
+  // Campo preenchido só com espaços conta como vazio.
+  f?.addEventListener("input", ({ target }) => {
+    target.setCustomValidity(target.value && !target.value.trim() ? "Preencha este campo." : "");
+  });
+
   if (f) f.addEventListener("submit", (ev) => {
 
     // Impede o envio tradicional do formulário.
@@ -217,12 +222,15 @@
   // Utiliza as informações preenchidas no formulário de contato.
   document.getElementById("enviarWhats")?.addEventListener("click", () => {
 
+    // Exige nome e mensagem; o e-mail não é usado no WhatsApp.
+    if (![f.cName, f.cMessage].every((campo) => campo.reportValidity())) return;
+
     // Recupera o nome e a mensagem, removendo espaços extras.
     const nome = f.cName.value.trim(), mensagem = f.cMessage.value.trim();
 
     // Monta o texto da mensagem com uma saudação, o nome do visitante
-    // e o conteúdo informado. Caso não haja mensagem, utiliza um texto padrão.
-    const texto = ["Olá!", nome && `Meu nome é ${nome}.`, mensagem || "Gostaria de saber mais sobre a igreja."].filter(Boolean).join(" ");
+    // e o conteúdo informado.
+    const texto = `Olá! Meu nome é ${nome}. ${mensagem}`;
 
     // Abre o WhatsApp com o número da comunidade e a mensagem preenchida.
     location.href = "https://wa.me/554734670446?text=" + encodeURIComponent(texto);
