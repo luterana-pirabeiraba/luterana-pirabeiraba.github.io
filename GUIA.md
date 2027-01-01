@@ -50,6 +50,7 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 | `descricao` | sim | Texto curto sobre o ministério |
 | `link` | sim | Endereço aberto ao clicar (Instagram, WhatsApp, vídeo etc.) |
 | `texto_link` | sim | Texto do link (ex.: `Ver no Instagram`) |
+| `descricao_video` | não | Texto mais detalhado, usado na página de vídeos |
 | `instagram` | não | Instagram do ministério, quando o `link` principal leva a outro lugar |
 
 ### Regras gerais

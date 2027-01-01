@@ -5,7 +5,8 @@
       {
         "horario": "9h e 19h",
         "titulo": "Culto de domingo",
-        "descricao": "O culto de domingo reúne a comunidade para louvar, ouvir a Palavra e viver a comunhão. Como Igreja, queremos construir pontes, amar, viver transformados e anunciar o que Cristo veio trazer.",
+        "descricao": "Louvor, Palavra e comunhão para toda a família.",
+        "descricao_video": "Dois horários, 9h e 19h, na Rua Olavo Bilac, 368. Há louvor, pregação da Palavra e comunhão. Nos cultos em família, as crianças participam do culto infantil, e há estacionamento próprio. Durante a semana, os PGMs voltam à mensagem do domingo em grupos pequenos.",
         "video": "https://www.instagram.com/reel/Df4xx_3pMR2/"
       }
     ]
@@ -16,8 +17,8 @@
       {
         "horario": "15h",
         "titulo": "Culto da Missão Diaconal",
-        "descricao": "Até 16h15, com pequenos grupos. Um culto de toda a Igreja, que acolhe também as famílias atendidas.",
-        "descricao_video": "O culto é de toda a Igreja e acolhe as famílias atendidas, para que vivam a fé, a comunhão e o pertencimento.",
+        "descricao": "Até 16h15, com pequenos grupos. Aberto a todos.",
+        "descricao_video": "Às terças, das 15h às 16h15, com culto e pequenos grupos. Participam os membros da comunidade e as famílias atendidas pela Missão Diaconal, que cuida de necessidades espirituais, emocionais e materiais. Você não precisa ser atendido pelo projeto para participar.",
         "video": "https://www.instagram.com/reel/Dec9uhwu5-b/"
       }
     ]
@@ -28,8 +29,8 @@
       {
         "horario": "19h30",
         "titulo": "Culto das Mulheres",
-        "descricao": "Uma vez por mês neste dia e horário.",
-        "descricao_video": "Um encontro para mulheres de todas as histórias ouvirem a Palavra, partilharem a vida e lembrarem que têm lugar na família de Deus.",
+        "descricao": "Palavra e partilha entre mulheres, uma vez por mês.",
+        "descricao_video": "Uma vez por mês, na quarta-feira às 19h30. As mulheres se reúnem para cultuar, estudar histórias e ensinamentos da Bíblia e relacioná-los com a própria vida.",
         "video": "https://www.instagram.com/reel/DgjBz60uxKx/"
       }
     ]
@@ -40,20 +41,20 @@
       {
         "horario": "7h",
         "titulo": "Café dos Homens",
-        "descricao": "Café, conversa e comunhão uma vez por mês.",
-        "descricao_video": "Homens reunidos para tomar café, louvar, ter comunhão e ouvir o que a Palavra de Deus ensina para a vida em casa, no trabalho e na sociedade.",
+        "descricao": "Café, comunhão e Palavra, uma vez por mês.",
+        "descricao_video": "Uma vez por mês, no sábado às 7h. Os homens tomam café juntos, louvam e ouvem o que a Palavra de Deus ensina sobre ser homem em casa, no trabalho e na sociedade.",
         "video": "https://www.instagram.com/reel/DeCJ4_JO-6B/"
       },
       {
         "horario": "14h30",
         "titulo": "JUMP",
-        "descricao": "Pré-mirins (8 a 11 anos) e mirins (11 a 16 anos). Grupo aberto: venha participar!",
+        "descricao": "Pré-mirins e mirins, de 8 a 16 anos.",
         "video": ""
       },
       {
         "horario": "19h",
         "titulo": "Culto da JELP",
-        "descricao": "Jovens que querem mais de Deus, em comunhão, louvor e Palavra. Vem também!",
+        "descricao": "O culto da nossa juventude.",
         "video": ""
       }
     ]

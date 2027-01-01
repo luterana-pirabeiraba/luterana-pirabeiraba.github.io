@@ -1,32 +1,33 @@
 [
   {
     "nome": "Ministério Infantil",
-    "descricao": "Um espaço para as crianças conhecerem o amor de Deus de um jeito próprio para a idade delas. Durante os cultos em família, elas participam do culto infantil.",
+    "descricao": "Ensino sobre o amor de Deus na linguagem das crianças. Durante os cultos em família, elas participam do culto infantil.",
     "link": "https://wa.me/554734670446?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Ministério%20Infantil.",
     "texto_link": "Perguntar horários"
   },
   {
     "nome": "PGM",
-    "descricao": "Pequenos Grupos Multiplicadores: encontros semanais para partilhar a mesa e refletir sobre a Palavra pregada no culto de domingo. São abertos a todos, independentemente de fé ou cultura, e acolhem bem quem está começando ou quer conhecer a fé de perto. Ser, fazer e multiplicar.",
+    "descricao": "Pequenos Grupos Multiplicadores: encontros semanais para partilhar a mesa e refletir sobre a pregação do domingo. Abertos a pessoas de qualquer fé ou cultura, inclusive a quem está começando.",
     "link": "https://wa.me/554734670446?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20PGMs%20e%20como%20participar.",
     "texto_link": "Encontrar um grupo",
     "instagram": "https://www.instagram.com/pgm.multiplicador/"
   },
   {
     "nome": "Projeto Casa",
-    "descricao": "Encontros e retiros para casais que desejam construir um casamento firmado em Deus, com tempo para cuidar da relação e fortalecer a família. As datas e os horários variam.",
+    "descricao": "Encontros e retiros para casais. As datas e os horários variam.",
+    "descricao_video": "Encontros e retiros para casais, com tempo para conversar, cuidar da relação e aprender a construir o casamento firmado em Deus. As datas e os horários variam: confirme com a secretaria pelo WhatsApp (47) 3467-0446.",
     "link": "https://www.instagram.com/reel/Dc1Y82nO9ZM/",
     "texto_link": "Assistir vídeo"
   },
   {
     "nome": "JELP",
-    "descricao": "A Juventude Luterana reúne jovens que querem mais de Deus, em comunhão, louvor e Palavra. Culto aos sábados, às 19h. Vem também!",
+    "descricao": "Juventude Luterana: comunhão, louvor e Palavra, com culto aos sábados, às 19h.",
     "link": "https://instagram.com/jelp_pira",
     "texto_link": "Ver no Instagram"
   },
   {
     "nome": "JUMP",
-    "descricao": "Grupo de pré-mirins (8 a 11 anos) e mirins (11 a 16 anos), para crescer na fé e fazer amizades. Encontros todos os sábados, às 14h30. É aberto: venha participar!",
+    "descricao": "Pré-mirins (8 a 11 anos) e mirins (11 a 16 anos). Grupo aberto, todos os sábados, às 14h30.",
     "link": "https://instagram.com/jump_pira",
     "texto_link": "Ver no Instagram"
   },
