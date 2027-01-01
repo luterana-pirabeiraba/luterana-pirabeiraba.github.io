@@ -10,12 +10,13 @@ O site apresenta a igreja à comunidade, divulga os cultos, os ministérios e o 
 
 ## ⚙️ Atualização de conteúdo
 
-A agenda e os ministérios são editados nos arquivos da pasta `data/`:
+A agenda, os ministérios e os vídeos são editados nos arquivos da pasta `data/`:
 
 * `agenda.json`: cultos e encontros da semana.
 * `ministerios.json`: ministérios exibidos na página de ministérios.
+* `videos.json`: vídeos e textos da página de vídeos.
 
-A página de vídeos reúne os links do Instagram desses dois arquivos. Os demais textos ficam nos arquivos `.html`. Veja o [Guia](GUIA.md).
+Os demais textos ficam nos arquivos `.html`. Veja o [Guia](GUIA.md).
 
 O vídeo da capa é o arquivo `video/hero.mp4`. Enquanto ele não existir, a capa mostra a imagem.
 
@@ -34,7 +35,7 @@ Para testar no computador, rode na pasta do projeto `python3 -m http.server 8000
 ├── contato.html
 ├── css/            base.css e main.css (do template) e site.css (ajustes)
 ├── js/             main.js (menu e rolagem), dados.js (lê data/) e rodape.js
-├── data/           agenda.json e ministerios.json
+├── data/           agenda.json, ministerios.json e videos.json
 ├── img/            imagens do site
 │   ├── logos/      logotipos da igreja
 │   ├── igreja/     fotos da igreja

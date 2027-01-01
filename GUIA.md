@@ -1,6 +1,6 @@
 # Como editar o conteúdo do site (arquivos `.json`)
 
-A agenda e os ministérios são controlados por dois arquivos JSON. Para atualizá-los, não é necessário mexer em HTML, CSS ou JavaScript: basta editar os arquivos da pasta [data](./data) e depois fazer o commit.
+A agenda e os ministérios são controlados por arquivos JSON. Para atualizá-los, não é necessário mexer em HTML, CSS ou JavaScript: basta editar os arquivos da pasta [data](./data) e depois fazer o commit.
 
 ### EXEMPLO: `agenda.json`: cultos e encontros da semana (exibidos em `index.html`)
 
@@ -28,8 +28,6 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 | `titulo` | sim | Nome do culto ou encontro |
 | `descricao` | sim | Texto curto sobre o encontro |
 | `video` | não | Link de um vídeo. Se preenchido, exibe "Assistir vídeo" |
-| `titulo_video` | não | Título usado só na página de vídeos |
-| `descricao_video` | não | Texto usado só na página de vídeos |
 
 ### EXEMPLO: `ministerios.json`: ministérios (exibidos em `ministerios.html`)
 
@@ -50,7 +48,6 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 | `descricao` | sim | Texto curto sobre o ministério |
 | `link` | sim | Endereço aberto ao clicar (Instagram, WhatsApp, vídeo etc.) |
 | `texto_link` | sim | Texto do link (ex.: `Ver no Instagram`) |
-| `descricao_video` | não | Texto mais detalhado, usado na página de vídeos |
 | `instagram` | não | Instagram do ministério, quando o `link` principal leva a outro lugar |
 
 ### Regras gerais
@@ -68,4 +65,12 @@ A agenda e os ministérios são controlados por dois arquivos JSON. Para atualiz
 
 O destaque "Último culto", no topo da página, mostra sozinho o envio mais recente do canal da igreja no YouTube. Se o último envio não for um culto, ele aparecerá ali do mesmo jeito.
 
-A página `videos.html` mostra automaticamente os links de reels ou posts do Instagram presentes nos dois arquivos JSON.
+A lista da página `videos.html` vem do arquivo `data/videos.json`, na ordem em que os itens aparecem:
+
+| Campo | Obrigatório | Descrição |
+|---|---|---|
+| `titulo` | sim | Nome do encontro ou ministério |
+| `descricao` | sim | Texto que acompanha o vídeo |
+| `video` | sim | Link de um reel ou post do Instagram |
+
+Ao trocar um vídeo, troque também o link no `agenda.json` (botão "Assistir vídeo") ou no `ministerios.json`, se ele aparecer lá.
